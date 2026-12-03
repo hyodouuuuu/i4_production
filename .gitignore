@@ -19,3 +19,5 @@ error_log
 *.sql.gz
 *.bak
 *.tmp
+
+/file_lama/
