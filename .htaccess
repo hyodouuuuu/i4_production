@@ -1,0 +1,21 @@
+# Laravel Shared Hosting Configuration
+# File ini diletakkan di root folder (public_html)
+# Berfungsi untuk redirect semua request ke folder public/
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Redirect semua request ke folder public/
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Alternatif: Jika hosting provider tidak mengizinkan redirect,
+# Anda bisa copy isi file public/index.php ke root dan modifikasi path-nya
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php74” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php74 .php .php7 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit

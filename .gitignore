@@ -1,0 +1,21 @@
+/vendor
+/node_modules
+public/storage
+.env
+.DS_Store
+Thumbs.db
+*.log
+storage/framework/cache/data/*
+!storage/framework/cache/data/.gitkeep
+storage/framework/sessions/*
+!storage/framework/sessions/.gitkeep
+storage/framework/views/*
+!storage/framework/views/.gitkeep
+.env.*
+
+# Temporary files
+error_log
+*.sql
+*.sql.gz
+*.bak
+*.tmp
