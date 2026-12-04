@@ -9,7 +9,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('paper_submissions', function (Blueprint $table) {
-            $table->integer('user_id')->change();
+            $table->unsignedBigInteger('user_id')->change();
         });
 
         if (! Schema::hasIndex('paper_submissions', 'paper_submissions_submission_code_unique')) {
