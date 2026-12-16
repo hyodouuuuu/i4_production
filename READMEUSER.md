@@ -1,50 +1,20 @@
-﻿# README AKUN USER
+﻿# Bootstrap akun admin
 
-Daftar akun user yang tersedia untuk login di aplikasi ini.
+Untuk database hosting yang baru:
 
----
+1. Atur tiga secret environment terpisah di hosting:
+   - `INITIAL_ADMIN_PASSWORD`
+   - `INITIAL_ADMIN_SDM_PASSWORD`
+   - `INITIAL_ADMIN_BENDAHARA_PASSWORD`
+2. Pastikan migrasi sudah dijalankan: `php artisan migrate --force`.
+3. Jalankan seeder secara eksplisit: `php artisan db:seed --class=AdminUserSeeder --force`.
 
-## Akun Admin
+Setiap password harus unik dan minimal 16 karakter. Nilainya tidak boleh dimasukkan ke Git atau dibagikan. Seeder membuat akun yang belum ada, menandainya terverifikasi, dan tidak mengganti password akun yang sudah ada. Perintah `php artisan db:seed` biasa tidak menjalankan seeder admin ini.
 
-| Field     | Value               |
-|-----------|---------------------|
-| Username  | amin                |
-| Email     | amin@example.com    |
-| Password  | password            |
-| Level     | admin               |
-| Status    | aktif               |
+Akun yang dibuat:
 
----
-
-## Akun Member / User
-
-| Field     | Value               |
-|-----------|---------------------|
-| Username  | smpn                |
-| Email     | smpn@example.com    |
-| Password  | password            |
-| Level     | member              |
-| Status    | aktif               |
-
----
-
-## Akun Test (sudah ada sebelumnya)
-
-| Field     | Value                   |
-|-----------|-------------------------|
-| Username  | testuser                |
-| Email     | test@example.com        |
-| Password  | password                |
-| Level     | member                  |
-
-| Field     | Value                   |
-|-----------|-------------------------|
-| Username  | adminuser               |
-| Email     | admin@example.com       |
-| Password  | password                |
-| Level     | admin                   |
-
----
-
-> **Catatan:** Password default semua akun adalah password  
-> Ganti password setelah login pertama kali.
+| Username | Email |
+|---|---|
+| `admin` | `admin@i4indonesia.org` |
+| `adminsdm` | `sdm@i4indonesia.org` |
+| `adminbendahara` | `bendahara@i4indonesia.org` |
