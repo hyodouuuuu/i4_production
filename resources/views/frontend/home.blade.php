@@ -631,7 +631,7 @@
         </div>
         <div>
             <span class="eyebrow">Ikatan Ilmuwan Indonesia Internasional</span>
-            <h1 class="hero-title">Menghubungkan Ilmuwan Indonesia di Seluruh Dunia</h1>
+            <h1 class="hero-title">Hubungggg Ilmuwan Indonesia di Seluruh Dunia</h1>
             <p class="hero-desc">Jaringan global yang didedikasikan untuk memajukan penelitian ilmiah, memfasilitasi kolaborasi internasional, dan berkontribusi pada pengembangan teknologi serta akademis Indonesia.</p>
             <div class="hero-btns">
                 @auth
